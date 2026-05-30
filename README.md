@@ -57,6 +57,7 @@
 ### 🔗 DeFi & Trading
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**NovaLaunch**](https://github.com/SifatHossain456/nova-launch) | pump.fun-style token launch platform — bonding curve, factory, AMM graduation | Next.js, Solidity |
 | [**DeFi Radar**](https://github.com/SifatHossain456/defi-radar) | Multi-chain DeFi intelligence — markets, protocol TVL, yields, and token risk analyzer | Next.js, DeFiLlama |
 | [**Rialo Syncred**](https://github.com/SifatHossain456/Rialo-Syncred) | Async lending protocol — decentralized borrowing & lending on Goerli | TypeScript, Solidity |
 | [**DexPulse**](https://github.com/SifatHossain456/dex-pulse) | Real-time DEX token tracker — hot pairs, trending, new listings across all chains | Next.js, DexScreener |
